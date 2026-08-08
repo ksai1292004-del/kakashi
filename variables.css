@@ -1,0 +1,19 @@
+:root{
+
+--bg:#050816;
+--card:#111827;
+--primary:#00d9ff;
+--primary-soft:rgba(0,217,255,.1);
+--secondary:#4f46e5;
+--success:#2dff7a;
+--text:#ffffff;
+--gray:#b8c1cc;
+--muted:#94a3b8;
+--glass:rgba(255,255,255,.05);
+--border:rgba(255,255,255,.08);
+--shadow:0 0 35px rgba(0,217,255,.25);
+--glow:0 0 30px rgba(0,217,255,.18);
+--radius:22px;
+--max-width:1400px;
+
+}

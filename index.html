@@ -1,0 +1,1970 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <!-- ==========================================
+         BASIC META
+    =========================================== -->
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="KAKASHI OS — Personal portfolio of Kotakonda Dinesh, focused on AI, robotics and intelligent software.">
+
+    <meta name="theme-color"
+          content="#050816">
+
+    <meta name="author"
+          content="Kotakonda Dinesh">
+
+    <title>KAKASHI OS | Kotakonda Dinesh</title>
+
+
+    <!-- ==========================================
+         FAVICON
+    =========================================== -->
+
+    <link rel="icon"
+          href="assets/images/favicon.svg"
+          type="image/svg+xml">
+
+
+    <!-- ==========================================
+         GOOGLE FONTS
+    =========================================== -->
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+
+    <!-- ==========================================
+         FONT AWESOME
+    =========================================== -->
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+
+    <!-- ==========================================
+         KAKASHI OS CSS
+    =========================================== -->
+
+    <link rel="stylesheet"
+          href="assets/css/variables.css">
+
+    <link rel="stylesheet"
+          href="assets/css/style.css">
+
+    <link rel="stylesheet"
+          href="assets/css/hero.css">
+
+    <link rel="stylesheet"
+          href="assets/css/about.css">
+
+    <link rel="stylesheet"
+          href="assets/css/skills.css">
+
+    <link rel="stylesheet"
+          href="assets/css/projects.css">
+
+    <link rel="stylesheet"
+          href="assets/css/timeline.css">
+
+    <link rel="stylesheet"
+          href="assets/css/contact.css">
+
+    <link rel="stylesheet"
+          href="assets/css/footer.css">
+
+    <link rel="stylesheet"
+          href="assets/css/animations.css">
+
+    <link rel="stylesheet"
+          href="assets/css/responsive.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- ==========================================
+         LOADER
+    =========================================== -->
+<div id="loader"
+     aria-hidden="true"
+     style="display: none;">
+</div>
+
+
+    <!-- ==========================================
+         AI NEURAL NETWORK BACKGROUND
+    =========================================== -->
+
+    <canvas id="network-canvas"
+            aria-hidden="true">
+    </canvas>
+
+
+    <!-- ==========================================
+         BACKGROUND GRID
+    =========================================== -->
+
+    <div class="background-grid"
+         aria-hidden="true">
+    </div>
+
+
+    <!-- ==========================================
+         CUSTOM CURSOR
+    =========================================== -->
+
+    <div class="cursor-dot"
+         aria-hidden="true">
+    </div>
+
+    <div class="cursor-ring"
+         aria-hidden="true">
+    </div>
+
+
+    <!-- ==========================================
+         HEADER / NAVIGATION
+    =========================================== -->
+
+    <header class="site-header">
+
+        <nav class="navbar"
+             aria-label="Main navigation">
+
+
+            <!-- LOGO -->
+
+            <a href="#home"
+               class="logo"
+               aria-label="KAKASHI OS Home">
+
+                KAKASHI<span>OS</span>
+
+            </a>
+
+
+            <!-- MOBILE MENU BUTTON -->
+
+            <button class="menu-toggle"
+                    type="button"
+                    aria-label="Open menu"
+                    aria-expanded="false">
+
+                <i class="fa-solid fa-bars"></i>
+
+            </button>
+
+
+            <!-- NAVIGATION LINKS -->
+
+            <ul class="nav-links">
+
+                <li>
+
+                    <a href="#home"
+                       class="nav-link active">
+
+                        Home
+
+                    </a>
+
+                </li>
+
+
+                <li>
+
+                    <a href="#about"
+                       class="nav-link">
+
+                        About
+
+                    </a>
+
+                </li>
+
+
+                <li>
+
+                    <a href="#skills"
+                       class="nav-link">
+
+                        Skills
+
+                    </a>
+
+                </li>
+
+
+                <li>
+
+                    <a href="#projects"
+                       class="nav-link">
+
+                        Projects
+
+                    </a>
+
+                </li>
+
+
+                <li>
+
+                    <a href="#timeline"
+                       class="nav-link">
+
+                        Journey
+
+                    </a>
+
+                </li>
+
+
+                <li>
+
+                    <a href="#contact"
+                       class="nav-link">
+
+                        Contact
+
+                    </a>
+
+                </li>
+
+            </ul>
+
+
+            <!-- RESUME -->
+
+            <a href="resume.pdf"
+               class="resume-btn magnetic"
+               download>
+
+                <i class="fa-solid fa-file-arrow-down"></i>
+
+                Resume
+
+            </a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- ==========================================
+         MAIN CONTENT
+    =========================================== -->
+
+    <main>
+
+
+        <!-- ======================================
+             HERO SECTION
+        ======================================= -->
+
+        <section class="hero section"
+                 id="home">
+
+
+            <!-- HERO LEFT -->
+
+            <div class="hero-left reveal">
+
+
+                <!-- STATUS -->
+
+                <span class="hero-tag">
+
+                    <span class="status-dot"></span>
+
+                    Available for Collaboration
+
+                </span>
+
+
+                <!-- SMALL TITLE -->
+
+                <p class="eyebrow">
+
+                    HELLO, I'M
+
+                </p>
+
+
+                <!-- MAIN NAME -->
+
+                <h1 class="hero-title">
+
+                    Kotakonda
+
+                    <br>
+
+                    <span>Dinesh</span>
+
+                </h1>
+
+
+                <!-- TYPING TEXT -->
+
+                <h2 class="hero-role">
+
+                    <span id="typing"></span>
+
+                </h2>
+
+
+                <!-- DESCRIPTION -->
+
+                <p class="hero-description">
+
+                    Turning ideas into intelligent reality.
+
+                    I build AI-powered applications,
+                    robotics solutions and modern web
+                    experiences focused on solving
+                    real-world problems.
+
+                </p>
+
+
+                <!-- HERO BUTTONS -->
+
+                <div class="hero-actions">
+
+
+                    <a href="#projects"
+                       class="primary-btn magnetic">
+
+                        <i class="fa-solid fa-rocket"></i>
+
+                        Explore My Work
+
+                    </a>
+
+
+                    <a href="resume.pdf"
+                       class="secondary-btn magnetic"
+                       download>
+
+                        <i class="fa-solid fa-download"></i>
+
+                        Download Resume
+
+                    </a>
+
+
+                </div>
+
+
+                <!-- HERO STATISTICS -->
+
+                <div class="hero-metrics">
+
+
+                    <div class="metric">
+
+                        <strong>AI</strong>
+
+                        <span>Core Focus</span>
+
+                    </div>
+
+
+                    <div class="metric">
+
+                        <strong>10+</strong>
+
+                        <span>Projects</span>
+
+                    </div>
+
+
+                    <div class="metric">
+
+                        <strong>∞</strong>
+
+                        <span>Learning</span>
+
+                    </div>
+
+
+                </div>
+
+
+            </div>
+
+
+            <!-- ==================================
+                 HERO RIGHT / AI PROFILE
+            =================================== -->
+
+            <div class="hero-right reveal">
+
+
+                <!-- OUTER HOLOGRAM ORBITS -->
+
+                <div class="profile-orbit orbit-one"></div>
+
+                <div class="profile-orbit orbit-two"></div>
+
+
+                <!-- PROFILE CARD -->
+
+                <article class="profile-card tilt-card">
+
+
+                    <!-- SCANNING LINE -->
+
+                    <div class="scan-line"></div>
+
+
+                    <!-- PROFILE HEADER -->
+
+                    <div class="profile-header">
+
+
+                        <div class="system-status">
+
+                            <span class="status-dot"></span>
+
+                            SYSTEM ONLINE
+
+                        </div>
+
+
+                        <span class="version">
+
+                            KAKASHI OS v1.0
+
+                        </span>
+
+
+                    </div>
+
+
+                    <!-- PROFILE IMAGE -->
+
+                    <div class="profile-image-wrap">
+
+
+                        <div class="image-ring"></div>
+
+
+                        <img src="assets/images/profile-placeholder.svg"
+                             alt="Portrait of Kotakonda Dinesh"
+                             id="profile-photo">
+
+
+                    </div>
+
+
+                    <!-- PROFILE NAME -->
+
+                    <h3>
+
+                        Kotakonda Dinesh
+
+                    </h3>
+
+
+                    <!-- PROFILE ROLE -->
+
+                    <p class="profile-role">
+
+                        Artificial Intelligence & Data Science
+
+                    </p>
+
+
+                    <!-- DIVIDER -->
+
+                    <div class="divider"></div>
+
+
+                    <!-- PROFILE INFORMATION -->
+
+                    <div class="profile-grid">
+
+
+                        <div>
+
+                            <span>Focus</span>
+
+                            <strong>
+                                AI & Robotics
+                            </strong>
+
+                        </div>
+
+
+                        <div>
+
+                            <span>Projects</span>
+
+                            <strong>
+                                10+
+                            </strong>
+
+                        </div>
+
+
+                        <div>
+
+                            <span>Status</span>
+
+                            <strong>
+                                Building
+                            </strong>
+
+                        </div>
+
+
+                        <div>
+
+                            <span>Mission</span>
+
+                            <strong>
+                                Innovate
+                            </strong>
+
+                        </div>
+
+
+                    </div>
+
+
+                    <!-- PROFILE FOOTER -->
+
+                    <div class="profile-footer">
+
+
+                        <span>
+                            NEURAL CORE
+                        </span>
+
+
+                        <span class="core-indicator">
+
+                            <i></i>
+
+                            ACTIVE
+
+                        </span>
+
+
+                    </div>
+
+
+                </article>
+
+
+            </div>
+
+
+            <!-- ==================================
+                 SCROLL INDICATOR
+            =================================== -->
+
+            <a href="#about"
+               class="scroll-indicator"
+               aria-label="Scroll to About">
+
+
+                <span>
+
+                    SCROLL
+
+                </span>
+
+
+                <i class="fa-solid fa-chevron-down"></i>
+
+
+            </a>
+
+
+        </section>
+
+
+
+        <!-- ======================================
+             ABOUT SECTION
+        ======================================= -->
+
+        <section class="about section"
+                 id="about">
+
+
+            <!-- SECTION HEADER -->
+
+            <div class="section-heading reveal">
+
+
+                <span class="section-kicker">
+
+                    01 / PROFILE
+
+                </span>
+
+
+                <h2>
+
+                    More Than A
+
+                    <span>Developer.</span>
+
+                </h2>
+
+
+                <p>
+
+                    I turn curiosity into projects,
+                    and projects into experience.
+
+                </p>
+
+
+            </div>
+
+
+            <!-- ABOUT GRID -->
+
+            <div class="about-grid">
+
+
+                <!-- ABOUT STORY -->
+
+                <div class="about-story glass-panel reveal">
+
+
+                    <span class="panel-label">
+
+                        IDENTITY.LOG
+
+                    </span>
+
+
+                    <h3>
+
+                        Building technology with curiosity,
+                        discipline and imagination.
+
+                    </h3>
+
+
+                    <p>
+
+                        I'm Kotakonda Dinesh, a B.Tech
+                        Artificial Intelligence & Data Science
+                        student who enjoys creating intelligent
+                        software, robotics systems and
+                        practical digital experiences.
+
+                    </p>
+
+
+                    <p>
+
+                        I like taking an idea from a rough
+                        concept to something people can
+                        actually interact with. Every project
+                        is an opportunity to learn a new
+                        technology, solve a harder problem
+                        and improve the way I build.
+
+                    </p>
+
+
+                    <!-- ABOUT TAGS -->
+
+                    <div class="about-tags">
+
+
+                        <span>
+                            AI
+                        </span>
+
+
+                        <span>
+                            Robotics
+                        </span>
+
+
+                        <span>
+                            Automation
+                        </span>
+
+
+                        <span>
+                            Web
+                        </span>
+
+
+                    </div>
+
+
+                </div>
+
+
+                <!-- MISSION -->
+
+                <div class="mission-panel glass-panel reveal">
+
+
+                    <span class="panel-label">
+
+                        MISSION.EXE
+
+                    </span>
+
+
+                    <div class="mission-icon">
+
+                        <i class="fa-solid fa-crosshairs"></i>
+
+                    </div>
+
+
+                    <h3>
+
+                        Turning Ideas Into
+                        Intelligent Reality.
+
+                    </h3>
+
+
+                    <p>
+
+                        Build technology that is useful,
+                        creative and capable of solving
+                        real-world problems.
+
+                    </p>
+
+
+                    <div class="mission-line"></div>
+
+
+                    <span class="japanese-accent">
+
+                        未来をつくる
+
+                    </span>
+
+
+                </div>
+
+
+            </div>
+
+
+            <!-- ABOUT STATISTICS -->
+
+            <div class="about-stats reveal">
+
+
+                <div class="stat-card">
+
+                    <strong data-counter="10">
+                        0
+                    </strong>
+
+                    <span>
+                        Projects
+                    </span>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <strong data-counter="8">
+                        0
+                    </strong>
+
+                    <span>
+                        Technologies
+                    </span>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <strong data-counter="3">
+                        0
+                    </strong>
+
+                    <span>
+                        AI Areas
+                    </span>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <strong>
+                        ∞
+                    </strong>
+
+                    <span>
+                        Learning
+                    </span>
+
+                </div>
+
+
+            </div>
+
+
+        </section>
+
+
+
+        <!-- ======================================
+             SKILLS SECTION
+        ======================================= -->
+
+        <section class="skills section"
+                 id="skills">
+
+
+            <!-- SECTION HEADER -->
+
+            <div class="section-heading reveal">
+
+
+                <span class="section-kicker">
+
+                    02 / CAPABILITIES
+
+                </span>
+
+
+                <h2>
+
+                    My
+
+                    <span>
+                        Technology Stack.
+                    </span>
+
+                </h2>
+
+
+                <p>
+
+                    Tools I use to turn ideas
+                    into working systems.
+
+                </p>
+
+
+            </div>
+
+
+            <!-- SKILLS DASHBOARD -->
+
+            <div class="skills-dashboard glass-panel reveal">
+
+
+                <!-- DASHBOARD HEADER -->
+
+                <div class="dashboard-head">
+
+
+                    <div>
+
+                        <span class="panel-label">
+
+                            NEURAL DASHBOARD
+
+                        </span>
+
+
+                        <h3>
+
+                            CORE CAPABILITIES
+
+                        </h3>
+
+                    </div>
+
+
+                    <span class="dashboard-status">
+
+                        <i></i>
+
+                        ONLINE
+
+                    </span>
+
+
+                </div>
+
+
+                <!-- SKILLS GRID -->
+
+                <div class="skills-grid">
+
+
+                    <!-- PYTHON -->
+
+                    <article class="skill-card">
+
+
+                        <div class="skill-icon">
+
+                            <i class="fa-brands fa-python"></i>
+
+                        </div>
+
+
+                        <div>
+
+                            <h4>
+                                Python
+                            </h4>
+
+                            <p>
+                                AI • Automation • Flask • Data
+                            </p>
+
+                        </div>
+
+
+                        <span class="skill-level">
+                            CORE
+                        </span>
+
+
+                    </article>
+
+
+                    <!-- AI -->
+
+                    <article class="skill-card">
+
+
+                        <div class="skill-icon">
+
+                            <i class="fa-solid fa-brain"></i>
+
+                        </div>
+
+
+                        <div>
+
+                            <h4>
+                                Artificial Intelligence
+                            </h4>
+
+                            <p>
+                                ML • Computer Vision • LLMs
+                            </p>
+
+                        </div>
+
+
+                        <span class="skill-level">
+                            CORE
+                        </span>
+
+
+                    </article>
+
+
+                    <!-- ROBOTICS -->
+
+                    <article class="skill-card">
+
+
+                        <div class="skill-icon">
+
+                            <i class="fa-solid fa-robot"></i>
+
+                        </div>
+
+
+                        <div>
+
+                            <h4>
+                                Robotics & IoT
+                            </h4>
+
+                            <p>
+                                ESP32 • Sensors • Automation
+                            </p>
+
+                        </div>
+
+
+                        <span class="skill-level">
+                            BUILD
+                        </span>
+
+
+                    </article>
+
+
+                    <!-- WEB -->
+
+                    <article class="skill-card">
+
+
+                        <div class="skill-icon">
+
+                            <i class="fa-solid fa-code"></i>
+
+                        </div>
+
+
+                        <div>
+
+                            <h4>
+                                Web Development
+                            </h4>
+
+                            <p>
+                                HTML • CSS • JavaScript • Flask
+                            </p>
+
+                        </div>
+
+
+                        <span class="skill-level">
+                            BUILD
+                        </span>
+
+
+                    </article>
+
+
+                    <!-- DATABASE -->
+
+                    <article class="skill-card">
+
+
+                        <div class="skill-icon">
+
+                            <i class="fa-solid fa-database"></i>
+
+                        </div>
+
+
+                        <div>
+
+                            <h4>
+                                Data & Databases
+                            </h4>
+
+                            <p>
+                                SQL • SQLite • Data Processing
+                            </p>
+
+                        </div>
+
+
+                        <span class="skill-level">
+                            BUILD
+                        </span>
+
+
+                    </article>
+
+
+                    <!-- TOOLS -->
+
+                    <article class="skill-card">
+
+
+                        <div class="skill-icon">
+
+                            <i class="fa-solid fa-screwdriver-wrench"></i>
+
+                        </div>
+
+
+                        <div>
+
+                            <h4>
+                                Developer Tools
+                            </h4>
+
+                            <p>
+                                Git • GitHub • VS Code • IntelliJ
+                            </p>
+
+                        </div>
+
+
+                        <span class="skill-level">
+                            TOOLS
+                        </span>
+
+
+                    </article>
+
+
+                </div>
+
+            </div>
+
+
+        </section>
+
+
+
+        <!-- ======================================
+             PROJECTS SECTION
+        ======================================= -->
+
+        <section class="projects section"
+                 id="projects">
+
+
+            <!-- SECTION HEADER -->
+
+            <div class="section-heading reveal">
+
+
+                <span class="section-kicker">
+
+                    03 / WORK
+
+                </span>
+
+
+                <h2>
+
+                    Things I've
+
+                    <span>
+                        Built.
+                    </span>
+
+                </h2>
+
+
+                <p>
+
+                    A selection of experiments,
+                    products and problem-solving projects.
+
+                </p>
+
+
+            </div>
+
+
+            <!-- PROJECT GRID -->
+
+            <div class="project-grid">
+
+
+                <!-- PROJECT 01 -->
+
+                <article class="project-card featured reveal">
+
+
+                    <div class="project-visual project-ai">
+
+
+                        <span class="project-number">
+                            01
+                        </span>
+
+
+                        <i class="fa-solid fa-microchip"></i>
+
+
+                        <span class="visual-label">
+                            AI SYSTEM
+                        </span>
+
+
+                    </div>
+
+
+                    <div class="project-content">
+
+
+                        <div class="project-meta">
+
+                            <span>
+                                FEATURED
+                            </span>
+
+                            <span>
+                                AI / WEB
+                            </span>
+
+                        </div>
+
+
+                        <h3>
+                            KAKUSEI
+                        </h3>
+
+
+                        <p>
+
+                            A futuristic productivity and
+                            self-improvement platform designed
+                            around goals, progress and
+                            personal growth.
+
+                        </p>
+
+
+                        <div class="tech-list">
+
+                            <span>Python</span>
+                            <span>Flask</span>
+                            <span>HTML/CSS</span>
+                            <span>JavaScript</span>
+
+                        </div>
+
+
+                        <a href="#"
+                           class="project-link">
+
+                            View Project
+
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                        </a>
+
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- PROJECT 02 -->
+
+                <article class="project-card reveal">
+
+
+                    <div class="project-visual project-bot">
+
+
+                        <span class="project-number">
+                            02
+                        </span>
+
+
+                        <i class="fa-solid fa-robot"></i>
+
+
+                        <span class="visual-label">
+                            ASSISTANT
+                        </span>
+
+
+                    </div>
+
+
+                    <div class="project-content">
+
+
+                        <div class="project-meta">
+
+                            <span>
+                                AI
+                            </span>
+
+                            <span>
+                                VOICE
+                            </span>
+
+                        </div>
+
+
+                        <h3>
+                            Kiyosh
+                        </h3>
+
+
+                        <p>
+
+                            An anime-inspired AI assistant
+                            exploring local LLMs, voice
+                            interaction and conversational
+                            interfaces.
+
+                        </p>
+
+
+                        <div class="tech-list">
+
+                            <span>Python</span>
+                            <span>Ollama</span>
+                            <span>LLM</span>
+                            <span>Flask</span>
+
+                        </div>
+
+
+                        <a href="#"
+                           class="project-link">
+
+                            View Project
+
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                        </a>
+
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- PROJECT 03 -->
+
+                <article class="project-card reveal">
+
+
+                    <div class="project-visual project-rover">
+
+
+                        <span class="project-number">
+                            03
+                        </span>
+
+
+                        <i class="fa-solid fa-seedling"></i>
+
+
+                        <span class="visual-label">
+                            ROBOTICS
+                        </span>
+
+
+                    </div>
+
+
+                    <div class="project-content">
+
+
+                        <div class="project-meta">
+
+                            <span>
+                                ROBOTICS
+                            </span>
+
+                            <span>
+                                AGRI-TECH
+                            </span>
+
+                        </div>
+
+
+                        <h3>
+                            KrishiDrishti
+                        </h3>
+
+
+                        <p>
+
+                            A smart agriculture concept using
+                            imaging, crop analysis and
+                            intelligent field monitoring
+                            to support farmers.
+
+                        </p>
+
+
+                        <div class="tech-list">
+
+                            <span>IoT</span>
+                            <span>Computer Vision</span>
+                            <span>ML</span>
+                            <span>Drone</span>
+
+                        </div>
+
+
+                        <a href="#"
+                           class="project-link">
+
+                            View Project
+
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                        </a>
+
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- PROJECT 04 -->
+
+                <article class="project-card reveal">
+
+
+                    <div class="project-visual project-shinka">
+
+
+                        <span class="project-number">
+                            04
+                        </span>
+
+
+                        <i class="fa-solid fa-bolt"></i>
+
+
+                        <span class="visual-label">
+                            PRODUCTIVITY
+                        </span>
+
+
+                    </div>
+
+
+                    <div class="project-content">
+
+
+                        <div class="project-meta">
+
+                            <span>
+                                WEB
+                            </span>
+
+                            <span>
+                                PRODUCT
+                            </span>
+
+                        </div>
+
+
+                        <h3>
+                            SHINKA
+                        </h3>
+
+
+                        <p>
+
+                            A personal development platform
+                            focused on goals, habits, progress
+                            and building a stronger daily routine.
+
+                        </p>
+
+
+                        <div class="tech-list">
+
+                            <span>Python</span>
+                            <span>Flask</span>
+                            <span>SQLite</span>
+
+                        </div>
+
+
+                        <a href="#"
+                           class="project-link">
+
+                            View Project
+
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                        </a>
+
+
+                    </div>
+
+                </article>
+
+
+            </div>
+
+
+        </section>
+
+
+
+        <!-- ======================================
+             JOURNEY / TIMELINE
+        ======================================= -->
+
+        <section class="timeline section"
+                 id="timeline">
+
+
+            <!-- SECTION HEADER -->
+
+            <div class="section-heading reveal">
+
+
+                <span class="section-kicker">
+
+                    04 / JOURNEY
+
+                </span>
+
+
+                <h2>
+
+                    The
+
+                    <span>
+                        Journey.
+                    </span>
+
+                </h2>
+
+
+                <p>
+
+                    Still learning.
+                    Still building.
+                    Still moving forward.
+
+                </p>
+
+
+            </div>
+
+
+            <!-- TIMELINE -->
+
+            <div class="timeline-track">
+
+
+                <!-- 2023 -->
+
+                <article class="timeline-item reveal">
+
+
+                    <span class="timeline-year">
+                        2023
+                    </span>
+
+
+                    <div class="timeline-dot"></div>
+
+
+                    <div class="timeline-card glass-panel">
+
+
+                        <span class="panel-label">
+                            BEGIN
+                        </span>
+
+
+                        <h3>
+                            B.Tech — AI & Data Science
+                        </h3>
+
+
+                        <p>
+
+                            Started the journey into
+                            Artificial Intelligence,
+                            programming and data-driven
+                            problem solving.
+
+                        </p>
+
+
+                    </div>
+
+
+                </article>
+
+
+
+                <!-- 2024 -->
+
+                <article class="timeline-item reveal">
+
+
+                    <span class="timeline-year">
+                        2024
+                    </span>
+
+
+                    <div class="timeline-dot"></div>
+
+
+                    <div class="timeline-card glass-panel">
+
+
+                        <span class="panel-label">
+                            EXPLORE
+                        </span>
+
+
+                        <h3>
+                            AI, Web & Robotics
+                        </h3>
+
+
+                        <p>
+
+                            Expanded into practical
+                            development through software
+                            experiments, IoT and robotics
+                            projects.
+
+                        </p>
+
+
+                    </div>
+
+
+                </article>
+
+
+
+                <!-- 2025 -->
+
+                <article class="timeline-item reveal">
+
+
+                    <span class="timeline-year">
+                        2025
+                    </span>
+
+
+                    <div class="timeline-dot"></div>
+
+
+                    <div class="timeline-card glass-panel">
+
+
+                        <span class="panel-label">
+                            BUILD
+                        </span>
+
+
+                        <h3>
+                            Intelligent Systems
+                        </h3>
+
+
+                        <p>
+
+                            Focused on AI assistants,
+                            computer vision, automation
+                            and real-world project ideas.
+
+                        </p>
+
+
+                    </div>
+
+
+                </article>
+
+
+
+                <!-- 2026 -->
+
+                <article class="timeline-item reveal">
+
+
+                    <span class="timeline-year">
+                        2026
+                    </span>
+
+
+                    <div class="timeline-dot"></div>
+
+
+                    <div class="timeline-card glass-panel">
+
+
+                        <span class="panel-label">
+                            CREATE
+                        </span>
+
+
+                        <h3>
+                            KAKASHI OS
+                        </h3>
+
+
+                        <p>
+
+                            Building a personal digital
+                            identity that brings together
+                            AI, engineering and creative
+                            technology.
+
+                        </p>
+
+
+                    </div>
+
+
+                </article>
+
+
+            </div>
+
+
+        </section>
+
+
+
+        <!-- ======================================
+             CONTACT SECTION
+        ======================================= -->
+
+        <section class="contact section"
+                 id="contact">
+
+
+            <div class="contact-card glass-panel reveal">
+
+
+                <!-- CONTACT INFORMATION -->
+
+                <div class="contact-copy">
+
+
+                    <span class="section-kicker">
+
+                        05 / CONNECT
+
+                    </span>
+
+
+                    <h2>
+
+                        Let's build something
+
+                        <span>
+                            intelligent.
+                        </span>
+
+                    </h2>
+
+
+                    <p>
+
+                        If you have an idea, project,
+                        collaboration or opportunity,
+                        I'd love to hear about it.
+
+                    </p>
+
+
+                    <!-- CONTACT LINKS -->
+
+                    <div class="contact-links">
+
+
+                        <a href="mailto:ksai1292004@gmail.com">
+
+                            <i class="fa-solid fa-envelope"></i>
+
+                            <span>
+                                ksai1292004@gmail.com
+                            </span>
+
+                        </a>
+
+
+                        <a href="https://ksai1292004-del.github.io"
+                           target="_blank"
+                           rel="noopener">
+
+                            <i class="fa-brands fa-github"></i>
+
+                            <span>
+                                GitHub
+                            </span>
+
+                        </a>
+
+
+                        <a href="https://www.linkedin.com/in/dinesh-k-2a7b56366"
+                           target="_blank"
+                           rel="noopener">
+
+                            <i class="fa-brands fa-linkedin"></i>
+
+                            <span>
+                                LinkedIn
+                            </span>
+
+                        </a>
+
+
+                    </div>
+
+
+                </div>
+
+
+                <!-- CONTACT FORM -->
+
+                <form class="contact-form"
+                      id="contact-form">
+
+
+                    <label>
+
+                        <span>
+                            Name
+                        </span>
+
+                        <input type="text"
+                               name="name"
+                               placeholder="Your name"
+                               required>
+
+                    </label>
+
+
+                    <label>
+
+                        <span>
+                            Email
+                        </span>
+
+                        <input type="email"
+                               name="email"
+                               placeholder="you@example.com"
+                               required>
+
+                    </label>
+
+
+                    <label>
+
+                        <span>
+                            Message
+                        </span>
+
+                        <textarea name="message"
+                                  rows="5"
+                                  placeholder="Tell me about your idea..."
+                                  required>
+                        </textarea>
+
+                    </label>
+
+
+                    <button class="primary-btn magnetic"
+                            type="submit">
+
+                        Send Message
+
+                        <i class="fa-solid fa-paper-plane"></i>
+
+                    </button>
+
+
+                    <p class="form-note"
+                       id="form-note">
+                    </p>
+
+
+                </form>
+
+
+            </div>
+
+
+        </section>
+
+
+    </main>
+
+
+
+    <!-- ==========================================
+         FOOTER
+    =========================================== -->
+
+    <footer class="site-footer">
+
+
+        <div>
+
+
+            <strong>
+                KAKASHI OS
+            </strong>
+
+
+            <span>
+                Turning ideas into intelligent reality.
+            </span>
+
+
+        </div>
+
+
+        <span>
+
+            © 2026 Kotakonda Dinesh.
+            Built with curiosity.
+
+        </span>
+
+
+    </footer>
+
+
+
+    <!-- ==========================================
+         GSAP
+    =========================================== -->
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.7/gsap.min.js">
+    </script>
+
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.7/ScrollTrigger.min.js">
+    </script>
+
+
+
+    <!-- ==========================================
+         KAKASHI OS JAVASCRIPT
+    =========================================== -->
+
+    <script src="assets/js/loader.js"></script>
+
+    <script src="assets/js/typing.js"></script>
+
+    <script src="assets/js/cursor.js"></script>
+
+    <script src="assets/js/particles.js"></script>
+
+    <script src="assets/js/scroll.js"></script>
+
+    <script src="assets/js/app.js"></script>
+
+
+</body>
+
+</html>

@@ -1,0 +1,13 @@
+.contact-card{display:grid;grid-template-columns:1fr 1fr;gap:60px;padding:50px}
+.contact-copy h2{font-family:"Orbitron",sans-serif;font-size:clamp(2rem,4vw,3.5rem);line-height:1.1;margin:18px 0}
+.contact-copy h2 span{color:var(--primary)}
+.contact-copy>p{color:var(--muted);max-width:500px}
+.contact-links{display:flex;flex-direction:column;gap:12px;margin-top:30px}
+.contact-links a{display:flex;align-items:center;gap:12px;color:#c9d3e1;font-size:.8rem}
+.contact-links i{width:30px;color:var(--primary)}
+.contact-links a:hover{color:var(--primary)}
+.contact-form{display:flex;flex-direction:column;gap:16px}
+.contact-form label span{display:block;font-size:.68rem;color:#8794a8;margin-bottom:6px}
+.contact-form input,.contact-form textarea{width:100%;border:1px solid var(--border);border-radius:13px;background:rgba(0,0,0,.18);color:#fff;padding:13px 14px;outline:none;resize:vertical}
+.contact-form input:focus,.contact-form textarea:focus{border-color:rgba(0,217,255,.55);box-shadow:0 0 0 3px rgba(0,217,255,.06)}
+.form-note{font-size:.72rem;color:var(--primary);min-height:18px}

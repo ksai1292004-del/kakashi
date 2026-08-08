@@ -1,0 +1,12 @@
+.skills-dashboard{padding:30px}
+.dashboard-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:25px}
+.dashboard-head h3{font-family:"Orbitron",sans-serif;font-size:1.15rem;margin-top:8px}
+.dashboard-status{font-size:.68rem;color:var(--success)}
+.dashboard-status i{display:inline-block;width:7px;height:7px;background:var(--success);border-radius:50%;box-shadow:0 0 10px var(--success);margin-right:6px}
+.skills-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.skill-card{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:16px;padding:20px;border:1px solid var(--border);border-radius:17px;background:rgba(255,255,255,.025);transition:.3s}
+.skill-card:hover{transform:translateY(-4px);border-color:rgba(0,217,255,.3);box-shadow:var(--glow)}
+.skill-icon{width:45px;height:45px;border-radius:13px;display:grid;place-items:center;color:var(--primary);background:var(--primary-soft);font-size:1.25rem}
+.skill-card h4{font-size:.95rem}
+.skill-card p{font-size:.7rem;color:var(--muted);margin-top:3px}
+.skill-level{font-family:"Orbitron",sans-serif;font-size:.55rem;color:var(--primary);letter-spacing:1px}
